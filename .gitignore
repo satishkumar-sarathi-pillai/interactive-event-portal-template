@@ -1,0 +1,22 @@
+# Secrets and local files — never commit these
+.env
+.env.*
+*.pem
+*.key
+service_role*
+node_modules/
+.DS_Store
+*.log
+
+# The answer key stays out of the public repo so participants cannot look it up.
+supabase/seed_questions.sql
+
+# E2E tests contain the answer key; kept outside the public repo.
+tests/
+
+# Facilitator material (local only, not published)
+facilitator/
+
+# Non-interactive config file — may contain path hints or org names the user wants private.
+# Remove this line if your event.config.json contains no sensitive information.
+event.config.json
